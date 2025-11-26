@@ -1,0 +1,36 @@
+.emergency-header {
+    background: linear-gradient(135deg, #1b2a49 0%, #0f4c81 100%);
+}
+
+.back-link:hover {
+    color: #0f4c81;
+}
+
+.contact-card {
+    border-top: 4px solid #3742fa;
+}
+
+.contact-card a {
+    color: #0f4c81;
+}
+
+.emergency-info h3 {
+    color: #3742fa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #3742fa;
+    box-shadow: 0 0 0 3px rgba(55, 66, 250, 0.15);
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #3742fa 0%, #1b2a49 100%);
+    box-shadow: 0 5px 15px rgba(55, 66, 250, 0.35);
+}
+
+.submit-btn:hover {
+    box-shadow: 0 8px 25px rgba(55, 66, 250, 0.5);
+}
+
+
